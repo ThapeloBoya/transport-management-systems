@@ -1,0 +1,64 @@
+/* src/styles/DriverDashboard.css */
+
+.driver-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: sans-serif;
+  padding: 1rem;
+}
+
+.driver-dashboard h1,
+.driver-dashboard h2 {
+  text-align: center;
+}
+
+.driver-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.driver-dashboard table,
+.driver-dashboard th,
+.driver-dashboard td {
+  border: 1px solid #ccc;
+}
+
+.driver-dashboard th,
+.driver-dashboard td {
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.driver-dashboard tr:hover {
+  background-color: #f2f2f2;
+  cursor: pointer;
+}
+
+.driver-dashboard form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.driver-dashboard input,
+.driver-dashboard select,
+.driver-dashboard button {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.driver-dashboard button {
+  width: fit-content;
+  cursor: pointer;
+  background-color: #036b64;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.driver-dashboard button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
